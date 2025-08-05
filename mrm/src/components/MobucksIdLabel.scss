@@ -1,0 +1,24 @@
+.mobucks-id-label {
+    z-index: 1000;
+    position:fixed;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    background: #003063;
+    width: auto;
+    margin-bottom: 0px;
+    border-radius: 5px;
+    padding: 2px 5px;
+    p {
+        margin: 0px;
+        width: auto;
+    }
+}
+.mobucks-id-label.bottom {
+    right: 0px;
+    bottom: -25px;
+}
+.mobucks-id-label.bottomfar {
+    right: 0px;
+    bottom: -50px;
+}

@@ -1,0 +1,47 @@
+version: "3"
+
+volumes:
+  mrs_local_mongo_data: {}
+
+services:
+  redis:
+    image: redis:6
+    container_name: mrs_local_redis
+    ports:
+      - "6379:6379"
+  mongo:
+    image: mongo:3.6.23
+    container_name: mrs_local_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mrs_local_mongo_data:/data/db
+  backend:
+    build:
+      context: ./mrs-backend/
+      dockerfile: ./Dockerfile_production
+    image: mobucksrmstudio_local_backend
+    container_name: mobucksrmstudio_local_backend
+    depends_on:
+      - mongo
+      - redis
+    volumes:
+      - .:/app:z
+    env_file:
+      - mrs-backend/.env.development
+    ports:
+      - "3000:3000"
+    command: pnpm dev start
+  # frontend:
+  #   build:
+  #     context: ./mrs-react/
+  #     dockerfile: ./Dockerfile
+  #   image: mobucksrmstudio_local_frontend
+  #   container_name: mobucksrmstudio_local_frontend
+  #   depends_on:
+  #     - backend
+  #   volumes:
+  #     - .:/app:z
+  #   ports:
+  #     - "3001:3000"
+  #   command: pnpm start

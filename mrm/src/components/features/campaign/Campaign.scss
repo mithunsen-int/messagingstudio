@@ -1,0 +1,42 @@
+.release-schedule {
+    .campaign-calendar {
+        .rdp-caption_start{
+            width: 100%;
+        }
+
+        .rdp-day_today {
+            // Remove bg for today if it's NOT selected or in the range
+            &:not([aria-selected]):not(.day-range-start):not(.day-range-middle):not(.day-range-end) {
+              background-color: transparent !important;
+              color: inherit !important;
+            }
+        
+            // Optional: reset hover state if needed
+            &:not([aria-selected]):hover {
+              background-color: transparent !important;
+              color: inherit !important;
+            }
+          }
+
+        table {
+            tr,th {
+                justify-content: space-between;
+            }
+
+            .aria-selected\:text-accent-foreground[aria-selected="true"]
+            {
+                background-color: var(--accent-foreground) !important;
+                color: var(--accent-foreground) !important;
+            }
+        }
+    }
+
+}
+
+.review-step {
+    .accordian-item {
+        h3 {
+            margin: 0 !important;
+        }
+    }
+}

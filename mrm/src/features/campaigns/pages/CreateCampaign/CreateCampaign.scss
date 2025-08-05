@@ -1,0 +1,134 @@
+.campaign-page-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 75vh;
+}
+
+.campaign-card {
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  max-width: 418px;
+  margin: 0 auto;
+  border: solid 1px #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.campaign-calendar {
+  width: 100%;
+  border-radius: 0.375rem;
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .campaign-card {
+    max-width: 100%;
+    margin: 0 1rem;
+  }
+}
+
+@keyframes slideOutLeft {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(-10%);
+    opacity: 0;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(10%);
+    opacity: 0;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(10%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-10%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-out-left {
+  animation: slideOutLeft 300ms ease-in-out forwards;
+}
+
+.animate-slide-out-right {
+  animation: slideOutRight 300ms ease-in-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 300ms ease-in-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 300ms ease-in-out forwards;
+}
+
+.release-schedule {
+  .campaign-calendar {
+    .rdp-caption_start {
+      width: 100%;
+    }
+
+    .rdp-day_today {
+      // Remove bg for today if it's NOT selected or in the range
+      &:not([aria-selected]):not(.day-range-start):not(.day-range-middle):not(.day-range-end) {
+        background-color: transparent !important;
+        color: inherit !important;
+      }
+
+      // Optional: reset hover state if needed
+      &:not([aria-selected]):hover {
+        background-color: transparent !important;
+        color: inherit !important;
+      }
+    }
+
+    table {
+      tr,
+      th {
+        justify-content: space-between;
+      }
+
+      .aria-selected\:text-accent-foreground[aria-selected='true'] {
+        background-color: var(--accent-foreground) !important;
+        color: var(--accent-foreground) !important;
+      }
+    }
+  }
+}
+
+.review-step {
+  .accordian-item {
+    h3 {
+      margin: 0 !important;
+    }
+  }
+}

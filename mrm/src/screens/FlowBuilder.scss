@@ -1,0 +1,20 @@
+.react-flow__node{
+  padding-bottom: 0!important;
+}
+
+.react-flow__node-usernode{
+  background: none!important;
+  border: none!important;
+  padding:0!important;
+}
+
+.px-4{
+  padding-left:0.1!important;
+}
+
+.react-flow__handle {
+  transform: none !important;
+  pointer-events: auto !important;
+  z-index:20!important;
+
+                }

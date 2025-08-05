@@ -1,0 +1,28 @@
+.breadcrumb-row {
+    // border-bottom: 1px solid #003063;
+    // margin-bottom: 10px;
+    .breadcrumb-col {
+        display: inline-flex;
+        a {
+            text-decoration: underline;
+        }
+        p {
+            margin-bottom: 0px;
+        }
+        .breadcrumb-separator {
+            margin: 0px 10px;
+            font-size: 25px;
+            position: relative;
+            top: -7px;
+        }
+    }
+}
+.maincta {
+    width: 100%;
+    font-weight: bold;
+    text-transform: uppercase;
+    .menuicon {
+        position: relative;
+        top: -0.8px;
+    }
+}

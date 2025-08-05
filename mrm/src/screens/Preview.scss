@@ -1,0 +1,346 @@
+.react-flow__panel.top.right {
+    z-index: 91; //make the right panel float on top of minimap always
+}
+
+html {
+    height: 100%;
+    width: 100%;
+    //background: black;
+}
+body {
+    position: relative;
+    height: auto;
+    min-height: 100% !important;
+   // background: black;
+    width: 100%;
+}
+.background {
+    //background: black;
+    width: 100%;
+    //height: 100vh;
+    padding: 20px 0px;
+    display:grid;
+    justify-content: center;
+    margin:auto;
+}
+.bubble.from-bot{font-size: 5px;}
+.preview-container {
+    width: 440px;
+    height: 850px;
+    background-image:url("https://storage.googleapis.com/otm-public/mobucksrm/659576rcs_background (1).png");
+    background-size: 100% 100%;
+    margin:auto;
+    border-radius: 16px;
+    background-repeat: round;
+}
+.span1_2{font-size:1.2em;}
+.span0_9{font-size:0.9em;}
+.show{display:block;}
+.hide{display:none!important;}
+.bold{font-weight: bolder;}
+.notification-title-text {
+    justify-content: center;
+    align-items: center;
+    //display: flex;
+    position: relative;
+    left: 50px;
+    top: 20px;
+    bottom: 0;
+    background: none;
+    overflow: auto;
+    padding: 0px 70px 18px 5px;
+    word-break: break-word;
+}
+
+.notification-title-text .span0_9{
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    line-height: 1.6;
+    overflow: hidden;
+}
+.notification-image-text{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+    left: 20px;
+    background: none;
+}
+
+.notification-preview-time{
+    position: absolute;
+    color: #fff;
+    top: 140px;
+    font-size: 3em;
+    font-weight: 600;
+    font-family: Roboto;
+}
+.notification-preview-time-new{
+    position: absolute;
+    color: #fff;
+    top: 100px;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.notification-preview-date{
+    position: absolute;
+    color: #fff;
+    top: 215px;
+    font-size: 1.2em;
+    /* font-weight: 600; */
+    font-family: Roboto;
+    /* margin: auto; */
+   // left: 40px;
+}
+.notification-preview-date-new{
+    position: absolute;
+    color: #fff;
+    top: 150px;
+    font-size: 1em;
+}
+.notification-preview-inside {
+    display: inline-flex;
+    background: white;
+    width: 85%;
+    height: 120px;
+    border-radius: 15px;
+    top: 80px;
+    position: relative;
+    cursor: pointer;
+}
+.notification-preview-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 440px;
+    height: 850px;
+    background-image:url("https://storage.googleapis.com/otm-public/mobucksrm/842071MRM-mobile-lockscreen-vertical.png");
+    background-size: 100% 100%;
+    //margin:0 40px 0 0;
+    border-radius: 16px;
+    background-repeat: round;
+    position: relative;
+}
+.notification-preview-container-new {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url("https://storage.googleapis.com/otm-public/mobucksrm/842071MRM-mobile-lockscreen-vertical.png");
+    background-size: contain;
+    border-radius: 16px;
+    position: relative;
+    background-color: #262626;
+    background-repeat: no-repeat;
+}
+.background.nomargin {
+    padding:10px 0 0 20px;
+}
+.preview-container.nomargin {
+    zoom: 90%;
+}
+.chat-title {
+    position: relative;
+    top: 50px;
+    left: 64px;
+    font-family: "Roboto", sans-serif;
+    opacity: 0.86;
+}
+.chat-scroll-container {
+    width:100%;
+    height: 590px;
+   // background:red;
+    position: relative;
+    top: 40px;
+    padding: 0px 20px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+.message .choices .choice{
+    font-size:5px;
+
+}
+.header-image-text{
+    text-align: center;
+    position: relative;
+    top: 70px;
+    border-bottom: 2px solid gainsboro;
+    box-shadow: 0 4px 5px -2px gainsboro;
+}
+
+.header-text{
+    word-break: break-word;
+   // padding: 0px 30px 0 30px;
+    padding: 15px 30px 7px 30px;
+}
+.header-image{
+    width: 75px;
+    display: inline-block;
+    position: relative;
+    border-radius: 30px;
+}
+.message .bubble.from-user{
+font-size:5px;
+}
+.controls {
+    margin-top: 30px;
+    color: white;
+    .btn {
+        opacity: 0.4;
+        font-size: 30px;
+        color: white;
+    }
+    .smaller {
+        font-size: 20px;
+    }
+    .btn:hover {
+        opacity: 1;
+    }
+}
+.device-selection-container {
+    border-radius: 16px;
+    background-color: #262626;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* mobile queries
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px)   {
+    .chat-title {
+        top: 40px;
+        left: 0;
+    }
+
+    .notification-preview-container{
+        width: 100%;
+        //height: 100%;
+        border-radius: 0px;
+        //background-size: contain;
+        background-repeat: no-repeat;
+        height: 100%;
+    }
+    .preview-container{
+        width: 96.5%;
+        height: 100%;
+        text-align: center;
+        position: relative;
+        bottom: 5px;
+    }
+    .background {
+        padding: 0px 0;
+        background: white;
+        display: inline-block;
+    }
+    .controls{
+       display:none;
+    }
+    .notification-title-text {
+        padding: 0px 20px 25px 40px;
+        left: 0px;
+        top: 10px;
+        overflow: hidden;
+    }
+    html {
+        height: 100%;
+        width: 100%;
+        background: white;
+     //   overflow: hidden;
+    }
+    .header-text{
+        word-break: break-word;
+        // padding: 0px 30px 0 30px;
+        padding: 15px 30px 0px 30px;
+        font-size: 0.9em;
+    }
+
+    .header-image-text {
+        top: 40px;
+    }
+    .notification-preview-time {
+        position: absolute;
+        color: #fff;
+        top: 95px;
+        font-size: 2.5em;
+        font-weight: 600;
+        font-family: Roboto;
+    }
+    .notification-preview-date {
+        position: absolute;
+        color: #fff;
+        top: 165px;
+        font-size: 1.2em;
+        font-family: Roboto;
+    }
+}
+@media screen and (max-width: 867px) and (orientation: landscape) {
+    html {
+        height: 100%;
+        width: 100%;
+        background: white;
+    }
+    .notification-preview-container {
+        width: 100%;
+        background-size: contain;
+        border-radius: 0;
+        background-image: url('https://storage.googleapis.com/otm-public/mobucksrm/798637MRM-mobile-lockscreen-horizontal.png');
+        background-repeat: no-repeat;
+        background-color: #262626;
+        //height: 180%;
+    }
+    .header-image-text {
+        top: 50px;
+    }
+    .notification-preview-inside {
+        display: inline-flex;
+        background: white;
+        width: 60%;
+        height: 120px;
+        border-radius: 15px;
+        bottom: 35px;
+        position: relative;
+        cursor: pointer;
+    }
+    .message .carousel-wrapper {
+        display: inline-flex;
+        width: 100%;
+        overflow-x: scroll;
+        gap: 14px;
+    }
+    .preview-container {
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .header-image-text {
+         top: 95px;
+    }
+    .preview-container{
+        width: 96.5%;
+        height: 100%;
+        text-align: center;
+    }
+    .chat-title {
+        top: 85px;
+        left: 0;
+    }
+    .background {
+        padding: 0px 0;
+        background: white;
+        display: inline-block;
+    }
+    .controls{
+        display:none;
+   }
+    .notification-title-text {
+        padding: 0px 0px 0px 50px;
+        left: 0px;
+        overflow: hidden;
+    }
+    .header-text{
+        word-break: break-word;
+        // padding: 0px 30px 0 30px;
+        padding: 15px 30px 0px 30px;
+    }
+}

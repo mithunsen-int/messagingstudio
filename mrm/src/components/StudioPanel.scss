@@ -1,0 +1,54 @@
+.react-flow__panel.top.right {
+    margin: 0px;
+    /* border-radius: 0px; */
+}
+.react-flow__handle {
+    width: 12px;
+    height: 12px;
+}
+.react-flow__handle-bottom {
+    bottom: -7px;
+}
+.react-flow__handle-top {
+    top: -6px;
+}
+.studio-panel.card {
+    border-radius: 0px;
+    height: 55vh;
+}
+.studio-panel.expanded.card {
+    width: 800px;
+    height: 99vh;
+}
+.studio-panel {
+    .card-header.panelheader {
+        padding: 0px;
+        display: inline-flex;
+    }
+    .panelicon {
+        font-weight: bold;
+        font-size: 20px;
+        padding: 10px;
+        width: 48px;
+        height: 48px;
+        line-height: 27px;
+    }
+    .panelicon:hover, .panelicon.active {
+        background-color: #ebebeb;
+        cursor:pointer;
+        color: #003063;
+    }
+    p.label {
+        font-size: 10px;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+    .card-body {
+        padding: 10px;
+        overflow: scroll;
+    }
+}
+.limitwidth {
+    max-width: 400px;
+    overflow: hidden;
+}

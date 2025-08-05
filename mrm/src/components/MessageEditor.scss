@@ -1,0 +1,68 @@
+.form-label {
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-top: 12px;
+}
+.sublabel-check {
+    margin-left: 20px;
+    .sublabel {
+        font-size: 13px;
+        opacity: 0.8;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+}
+.textarea-message {
+    max-width: 360px;
+}
+.message-preview {
+    max-width: 380px;
+}
+.maincta {
+    max-width: 366px;
+}
+.pills {
+    display: inline-flex;
+    width: calc(100% + 22px);
+    margin:0px -12px 20px -11px;
+    button.pill {
+        text-transform: uppercase;
+        font-size: 13px;
+        width: 100%;
+        margin: 0px;
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 0px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        height: 45px;
+        background: #919191;
+        border: 1px solid #919191;
+        color: rgb(230, 230, 230);
+        border-bottom: none;
+
+    }
+    button.pill.active {
+        background:white;
+        color: #003063;
+        border-color: rgb(202, 202, 202);
+    }
+}
+.animated {
+    animation-duration: 0.3s;
+    animation-fill-mode: both;
+    animation-timing-function: ease-in-out;
+}
+.animated.fadeIn {
+    animation-name: fadeInUp;
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 100%, 0);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}

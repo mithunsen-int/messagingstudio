@@ -1,0 +1,21 @@
+.nav-item {
+    padding: 0px 10px;
+    svg {
+        position: relative;
+        top: -1px;
+        font-size: 20px;
+        margin-right: 5px;
+    }
+    a.btn {
+        color: white;
+    }
+    a.btn.active {
+        color: black;
+    }
+    a.btn.btn-primary.active {
+        color: white;
+    }
+}
+a.active {
+    text-decoration: underline;
+}

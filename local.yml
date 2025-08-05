@@ -1,0 +1,18 @@
+version: "3"
+
+volumes:
+  mrs_local_mongo_data: {}
+
+services:
+  redis:
+    image: redis:6
+    container_name: mrs_local_redis
+    ports:
+      - "6379:6379"
+  mongo:
+    image: mongo:3.6.23
+    container_name: mrs_local_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mrs_local_mongo_data:/data/db
